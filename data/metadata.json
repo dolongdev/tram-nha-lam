@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "version": "bea6625729e8a600",
+  "exportedAt": "2026-12-26T16:36:51.640Z",
+  "total": 583,
+  "files": {
+    "phat-hoc": {
+      "count": 583,
+      "sha256": "b81fefbe648188a4288834f9f60e4cb671c1ea2446b691272ef64e3921c0e932"
+    },
+    "ky-nang": {
+      "count": 0,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "sinh-hoat": {
+      "count": 0,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "luyen-tap": {
+      "count": 0,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "tai-lieu": {
+      "count": 0,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  }
+}
